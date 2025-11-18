@@ -5,10 +5,10 @@ import { BarChart3, TrendingUp, Users, DollarSign, ArrowUpRight, ArrowDownRight 
 export default function DashboardPage() {
   // Mock data - in production, fetch from Supabase
   const stats = {
-    revenue: { value: "Rp 45.2M", change: "+12.5%", trend: "up" },
-    users: { value: "1,234", change: "+8.3%", trend: "up" },
-    conversion: { value: "3.2%", change: "-0.5%", trend: "down" },
-    events: { value: "89,542", change: "+15.2%", trend: "up" },
+    revenue: { value: "Rp 45.2M", change: "+12.5%", trend: "up" as const },
+    users: { value: "1,234", change: "+8.3%", trend: "up" as const },
+    conversion: { value: "3.2%", change: "-0.5%", trend: "down" as const },
+    events: { value: "89,542", change: "+15.2%", trend: "up" as const },
   };
 
   return (
